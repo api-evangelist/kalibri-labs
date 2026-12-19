@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kalibri Labs is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Kalibri Labs provides hospitality data and forecasting solutions through its AI‑powered Hummingbird platform. The company offers a suite of tools for owners, management companies, developers, brands, and property teams to optimize revenue, market investments, and portfolio performance. Its services include profit‑first analytics, market insights, forecasting AI, and extensive U.S. hotel performance data, helping clients make data‑driven decisions across the hotel industry.
 
-**Areas:** Company
+**Areas:** Company · Hospitality · Data · Forecasting · AI · RevenueManagement
 
 ## Kalibri Labs on APIs.io
 
@@ -90,29 +90,37 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://kalibrilabs.com)
+- [Documentation](https://www.kalibrilabs.com/for-developers/)
+- [Getting started](https://www.kalibrilabs.com/for-developers/)
+- [API reference](https://www.kalibrilabs.com/for-developers/)
+- [Support](https://www.kalibrilabs.com/contact-us/)
+- [Blog](https://www.kalibrilabs.com/news-insights/)
+- [Terms of service](https://www.kalibrilabs.com/terms-conditions/)
+- [Privacy policy](https://www.kalibrilabs.com/privacy-policy/)
+- [GitHub](https://github.com/KalibriLabs)
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 19.9** — emerging · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 17.0 |
 
-**Agent readiness 14.8** — agent-aware
+**Agent readiness 21.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -125,7 +133,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
@@ -136,7 +144,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kalibri-labs/](https://apis.io/providers/kalibri-labs/).
 
